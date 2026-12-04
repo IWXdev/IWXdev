@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10131a,100:1d232f&height=200&section=header&text=IWX&fontSize=90&fontColor=5fb4ff&desc=Independent%20Game%20Development%20Studio&descAlignY=75&descColor=8a93a6" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:983cab,100:0004f5&height=200&section=header&text=IWX&fontSize=110&fontColor=c75232&desc=Independent%20Game%20Development%20Studio&descAlignY=75&descColor=ff2200" />
 </p>
 <p align="center">
   <strong>Indie Game Developer | Self-Taught | Crafting Digital Worlds</strong><br>
@@ -59,10 +59,10 @@ I am a programmer and passionate game developer.
  
 ### 📊 Performance Metrics
  
-<p align="center">
-  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=IWXdev&show_icons=true&count_private=true&hide_border=true&bg_color=10131a&title_color=5fb4ff&icon_color=ffb454&text_color=e9edf3" />
-  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=IWXdev&layout=compact&hide_border=true&count_private=true&bg_color=10131a&title_color=5fb4ff&text_color=e9edf3" />
-</p>
+<div align="center">
+  <img height="180em" src="./profile/stats.svg" alt="GitHub Stats" />
+  <img height="180em" src="./profile/top-langs.svg" alt="Top Languages" />
+</div>
 ---
  
 ## 🕹️ Connect with Me
@@ -77,5 +77,5 @@ I am a programmer and passionate game developer.
  
 </div>
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d232f,100:10131a&height=100&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c73c32,100:c78632&height=100&section=footer" width="100%"/>
 </p>
